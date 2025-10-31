@@ -10,6 +10,7 @@ import matplotlib.pyplot as plt
 # ConfiguraciÃ³n de la app
 st.set_page_config(page_title="K-Means con PCA y Comparativa", layout="wide")
 st.title("Clustering Interactivo con K-Means y PCA (Comparacion Antes/Despues)")
+st.write("**Luis F Arce**")
 st.write("""
 Sube tus datos, aplica **K-Means**, y observa cÃ³mo el algoritmo agrupa los puntos en un espacio reducido con **PCA (2D o 3D)**.  
 TambiÃ©n puedes comparar la distribuciÃ³n **antes y despuÃ©s** del clustering.
